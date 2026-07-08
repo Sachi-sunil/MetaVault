@@ -1,0 +1,7 @@
+PyMuPDF==1.24.9        # PDF text + embedded metadata + page rendering (for OCR)
+pytesseract==0.3.13     # OCR wrapper around the Tesseract binary
+Pillow==10.4.0          # Image handling for OCR
+psycopg2-binary==2.9.9  # PostgreSQL driver
+watchdog==5.0.2         # Folder monitoring (filesystem events)
+anthropic==0.34.2       # Claude API client (AI fallback extraction)
+python-dotenv==1.0.1    # Load config from .env
